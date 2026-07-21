@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="img/Logo-F.png.jpeg">
+    <title>Ford Ranger | Lançamento</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <a class="hero-logo" href="index.html">
+            <img src="img/logo-ford-256.png" height="50" alt="Logotipo Ford"></a>
+        <nav>
+            <a href="index.html">Home</a>
+
+            <a href="lancamento.html" class="active">Lançamento</a>
+
+            <a href="contato.html">Contato</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <div class="video-wrapper">
+            <iframe src="https://www.youtube.com/embed/vQsryuNmsL0" frameborder="0"
+                title="Vídeo de lançamento Ford Ranger"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen></iframe>
+        </div>
+
+        <div class="comparador">
+
+            <div class="card">
+                <img src="img/XL_Cabine.jpg" alt="XL">
+
+                <label>
+                    <input type="checkbox" value="xl">
+                    <span>XL Cabine Simples 2.2 Diesel</span>
+                </label>
+                <p>4x4 • Manual • 160 cv</p>
+                <p class="preco">R$ 210.000</p>
+            </div>
+
+            <div class="card">
+                <img src="img/xls_2_2_diesel.jpg" alt="XLS">
+
+                <label>
+                    <input type="checkbox" value="xls">
+                    <span>XLS 2.2 Diesel 4x4 AT</span>
+                </label>
+                <p>4x4 • Automático • 160 cv</p>
+                <p class="preco">R$ 250.000</p>
+            </div>
+
+            <div class="card">
+                <img src="img/storm.jpg" alt="Storm">
+
+                <label>
+                    <input type="checkbox" value="storm">
+                    <span>Storm 3.2 Diesel 4x4 AT</span>
+                </label>
+                <p>4x4 • Automático • 200 cv</p>
+                <p class="preco">R$ 250.000</p>
+            </div>
+        </div>
+
+        <div class="centro">
+            <button class="btn-comparar" onclick="compararVeiculos()">
+                Comparar Carros
+            </button>
+        </div>
+
+        <div id="comparacao"></div>
+    </main>
+
+    <footer>
+        <div class="footer-social">
+            <span>Redes Sociais</span>
+            <div class="social-icons">
+                <a href="https://www.facebook.com/FordBrasil/?locale=pt_BR" target="_blank" rel="noopener noreferrer">
+                    <img src="img/facebook-50.png" alt="Facebook">
+                </a>
+                <a href="https://www.instagram.com/fordbrasil/" target="_blank" rel="noopener noreferrer">
+                    <img src="img/instagram-logo-50.png" alt="Instagram">
+                </a>
+                <a href="https://www.youtube.com/fordbrasil" target="_blank" rel="noopener noreferrer">
+                    <img src="img/youtube-squared-50.png" alt="YouTube">
+                </a>
+            </div>
+        </div>
+        <p>© 2026 Ford. Todos os direitos reservados.</p>
+        <a class="hero-logo" href="index.html">
+            <img src="img/ford-96.png" height="30" alt="Logotipo Ford"></a>
+    </footer>
+
+    <script src="js/comparador.js"></script>
+</body>
+
+</html>
